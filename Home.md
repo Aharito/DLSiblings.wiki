@@ -49,18 +49,19 @@
 		&thumbOptions=`{"tv.article_intro_img":{"small":"280x160","medium":"700x400"}}`   //Здесь НЕ надо менять точку на подчеркивание (это не шаблон)
 		
 		&ownerTPL=`@CODE:<div class="row latest-news inline-showcase">[+wrap+]</div><hr>`										
-		&tpl=`@CODE:<div class="column col-1-1-2-4-4 margin-bottom-30">   //А здесь везде надо менять                   
-		<div class="article-announce-img">
-			<img class="img-responsive" src="[+tv_article_intro_img_medium+]" alt="[+e_title+] | [(cfg_company_brand_name)]">				
-		</div>
-
-		<div class="article-announce-content">
-			<div class="article-announce-header">
-				<a href="[+url+]">[+tv_h1+]</a>
+		&tpl=`@CODE:
+		<div class="column col-1-1-2-4-4 margin-bottom-30">   //А здесь везде надо менять                   
+			<div class="article-announce-img">
+				<img class="img-responsive" src="[+tv_article_intro_img_medium+]" alt="[+e_title+] | [(cfg_company_brand_name)]">				
 			</div>
-		</div>
 
-		<a href="[+url+]" class="wrapper-link"></a>
+			<div class="article-announce-content">
+				<div class="article-announce-header">
+					<a href="[+url+]">[+tv_h1+]</a>
+				</div>
+			</div>
+
+			<a href="[+url+]" class="wrapper-link"></a>
 		</div>`
 		&Qty=`2`
 		&tvList=`article_intro_img,h1`
